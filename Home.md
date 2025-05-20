@@ -1,0 +1,1 @@
+Welcome to the MVault wiki! Full documentation available [here](https://mrognor.github.io/MVault/).
